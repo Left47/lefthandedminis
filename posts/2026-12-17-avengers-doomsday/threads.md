@@ -1,0 +1,1 @@
+Doomsday is here 🟢 All three of my Dooms came off the shelf for opening night: Marvel Zombies Doom (the one guy in that timeline who refuses to get infected), Marvel United Emperor Doom on his throne, and classic chibi Doom from the Fantastic Four set. All painted last year. Three scales, one ego.
