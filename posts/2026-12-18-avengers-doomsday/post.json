@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-18-avengers-doomsday",
+  "date": "2026-12-18",
+  "title": "Three Dooms for Doomsday",
+  "type": "roundup",
+  "game": "Marvel United",
+  "hold": true,
+  "images": [
+    {
+      "file": "01-zombies-doom.jpg",
+      "alt": "Marvel Zombies Doctor Doom standing in a bright green hooded cloak and steel-blue armor, gold belt, one fist raised, on a rubble and brick base against black",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-emperor-doom.jpg",
+      "alt": "Marvel United Emperor Doom, a chibi Doctor Doom in a white hooded cloak and silver armor, seated on a throne of swirling green energy, on a black base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-marvel-united-doom.jpg",
+      "alt": "Marvel United Doctor Doom in a green hooded cloak and steel mask, one gauntlet raised, standing on a grey castle tower base against white",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "04-zombies-doom-fist.jpg",
+      "alt": "Marvel Zombies Doctor Doom from a three-quarter angle, green cloak sweeping behind him, gold belt and holster, fist raised beside a broken brick wall",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  },
+  "buffer": {
+    "instagram": {
+      "dueAt": "2026-12-18T11:07:00-05:00"
+    },
+    "threads": {
+      "dueAt": "2026-12-18T11:37:00-05:00"
+    },
+    "tiktok": {
+      "dueAt": "2026-12-18T17:32:00-05:00",
+      "title": "Three Dooms for Doomsday"
+    }
+  }
+}
