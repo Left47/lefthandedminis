@@ -1,0 +1,90 @@
+{
+  "slug": "2026-12-31-art-vs-artist-2026",
+  "date": "2026-12-31",
+  "title": "Art vs. artist, 2026",
+  "type": "roundup",
+  "game": "Hobby",
+  "hold": true,
+  "images": [
+    {
+      "file": "01-grid.jpg",
+      "alt": "Three-by-three grid of 2026 minis on black velvet: Commander Shepard, a Tomb Kings Thrower, Dazzler, Wrex, Jim smiling in the center in front of his paint racks, a Human Catcher, a Skaven Gutter Runner, Grenadiers Knight Thrower Rogerin, and Longshot",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-shepard.jpg",
+      "alt": "Mass Effect Commander Shepard in dark blue N7 armor, a pistol raised and an orange omni-tool blade glowing on his arm, on a lava base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-tomb-kings-thrower.jpg",
+      "alt": "Blood Bowl Tomb Kings Thrower, a skeleton in gold armor and black, winding up to throw the ball, on a desert base with tufts and a white pitch line",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "04-dazzler.jpg",
+      "alt": "Marvel United Dazzler in blue and pink with a red jacket and headband, pink light blasts in both hands, on a crystal rock base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "05-wrex.jpg",
+      "alt": "Mass Effect Wrex, a hulking krogan in dark red armor gripping a shotgun, hunched forward on a cracked glowing lava base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "06-the-artist.jpg",
+      "alt": "Jim, the painter, smiling in glasses and a green henley at his painting desk, wooden racks of paint bottles and a desk lamp behind him",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "07-human-catcher.jpg",
+      "alt": "Blitz Bowl Human Catcher in shiny blue and white armor with red gloves, leaping on one foot to snag the ball overhead, on a grass base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "08-skaven-gutter-runner.jpg",
+      "alt": "Blood Bowl Skaven Gutter Runner in a dark blue hood and tattered purple cape, crouched low with a long tail, on a bright green base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "09-rogerin.jpg",
+      "alt": "Holy Hand Grenadiers Knight Thrower Rogerin, No. 6, arm flung forward, gold stag-antler crest, slate blue helm, red and cream tunic, on a static grass base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "10-longshot.jpg",
+      "alt": "Marvel United Longshot with blonde hair and a black suit, throwing blue knives mid-leap over a red brick wall",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  },
+  "buffer": {
+    "instagram": {
+      "id": "6ac029285831428806a5df39",
+      "dueAt": "2026-12-31T11:07:00-05:00"
+    },
+    "threads": {
+      "id": "6ac0292b5831428806a5df68",
+      "dueAt": "2026-12-31T11:37:00-05:00"
+    },
+    "tiktok": {
+      "id": "6ac0292e08f9f1f9691a5b80",
+      "dueAt": "2026-12-31T17:32:00-05:00",
+      "title": "Art vs artist: 2026 🎨"
+    }
+  }
+}
