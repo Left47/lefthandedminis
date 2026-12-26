@@ -8,7 +8,7 @@
   "images": [
     {
       "file": "01-grid.jpg",
-      "alt": "Three-by-three grid of 2026 minis on black velvet: Marvel United Banshee, a Tomb Kings Thrower, Dazzler, Wrex, Jim smiling in the center in front of his paint racks, a Human Catcher, a Skaven Gutter Runner, Grenadiers Knight Thrower Rogerin, and Longshot",
+      "alt": "Three-by-three grid of 2026 minis on black velvet: Marvel United Banshee, a Tomb Kings Thrower, Dazzler, Wrex, Jim smiling in the center in front of his paint racks, Moon Girl riding Devil Dinosaur, StarCraft Zeratul, Grenadiers Knight Thrower Rogerin, and Longshot",
       "width": 1080,
       "height": 1350
     },
@@ -43,14 +43,14 @@
       "height": 1350
     },
     {
-      "file": "07-human-catcher.jpg",
-      "alt": "Blitz Bowl Human Catcher in shiny blue and white armor with red gloves, leaping on one foot to snag the ball overhead, on a grass base",
+      "file": "07-moon-girl-devil-dinosaur.jpg",
+      "alt": "Marvel United Moon Girl riding Devil Dinosaur, a huge red dinosaur with slate blue scales and bared teeth, on a small rubble base with a traffic cone",
       "width": 1080,
       "height": 1350
     },
     {
-      "file": "08-skaven-gutter-runner.jpg",
-      "alt": "Blood Bowl Skaven Gutter Runner in a dark blue hood and tattered purple cape, crouched low with a long tail, on a bright green base",
+      "file": "08-zeratul.jpg",
+      "alt": "StarCraft Zeratul striding forward with teal skin, gold armor and a tattered purple cloak, clear blade out to the side, on a rocky base over a dead Zerg",
       "width": 1080,
       "height": 1350
     },
