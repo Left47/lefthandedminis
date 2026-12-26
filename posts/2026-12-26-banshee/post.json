@@ -41,5 +41,20 @@
     "instagram": "instagram.md",
     "threads": "threads.md",
     "tiktok": "tiktok.md"
+  },
+  "buffer": {
+    "instagram": {
+      "id": "6b300cc56a8dfd2bf75811bb",
+      "dueAt": "2026-12-27T07:27:00-05:00"
+    },
+    "threads": {
+      "id": "6b300cc5e8f6f9c9e76b9cc1",
+      "dueAt": "2026-12-27T10:17:00-05:00"
+    },
+    "tiktok": {
+      "id": "6b300cc62b0a871074644dcd",
+      "dueAt": "2026-12-29T06:34:00-05:00",
+      "title": "Banshee, mid-scream 🗣️"
+    }
   }
 }
