@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-26-banshee",
+  "date": "2026-12-26",
+  "title": "Banshee",
+  "type": "finished",
+  "game": "Marvel United",
+  "project": "X-Men",
+  "images": [
+    {
+      "file": "01-front.jpg",
+      "alt": "Marvel United Banshee from the front, mid-scream with arms spread, blonde hair, yellow and dark blue X-Men uniform, striped yellow and blue wings, on a grey rubble base",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-right-angle.jpg",
+      "alt": "Banshee turned to the right, mouth open in a yell, striped wings swept back behind him, one yellow boot up on a grey rock",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-left-angle.jpg",
+      "alt": "Banshee turned to the left, green eyes and open mouth in view, one arm reaching forward and one back along his striped wing",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "04-wing-side.jpg",
+      "alt": "Banshee from his left side and slightly behind, showing the yellow-to-orange rings on the underside of his dark blue wing",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "05-profile.jpg",
+      "alt": "Right profile of Banshee leaning into a scream, both striped wings trailing behind him, on a rubble base against black velvet",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  }
+}
