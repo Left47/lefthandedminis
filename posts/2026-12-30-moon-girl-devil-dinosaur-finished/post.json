@@ -44,12 +44,15 @@
   },
   "buffer": {
     "instagram": {
+      "id": "6b3021633b7750b7ea25343e",
       "dueAt": "2026-12-30T06:07:00-05:00"
     },
     "threads": {
+      "id": "6b302164eecc05c0d3a7fc6b",
       "dueAt": "2026-12-30T10:23:00-05:00"
     },
     "tiktok": {
+      "id": "6b302164e70c382fd89509d2",
       "dueAt": "2026-12-30T08:40:00-05:00",
       "title": "Moon Girl & Devil Dinosaur, done 🦖"
     }
@@ -57,6 +60,16 @@
   "reel": {
     "file": "reel.mp4",
     "music": "Streamable Beats: Rocks and Roads (no original sound)",
-    "buffer": {}
+    "buffer": {
+      "instagram": {
+        "id": "6b302165b240e18b87195041",
+        "dueAt": "2027-01-01T18:07:00-05:00"
+      },
+      "tiktok": {
+        "id": "6b3021656a8dfd2bf7602e2a",
+        "dueAt": "2027-01-01T19:02:00-05:00",
+        "title": "OK, now it's done 🦖"
+      }
+    }
   }
 }

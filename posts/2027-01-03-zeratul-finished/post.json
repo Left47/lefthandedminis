@@ -44,12 +44,15 @@
   },
   "buffer": {
     "instagram": {
+      "id": "6b302165b240e18b87195043",
       "dueAt": "2027-01-03T07:27:00-05:00"
     },
     "threads": {
+      "id": "6b302166eecc05c0d3a7fcba",
       "dueAt": "2027-01-04T10:17:00-05:00"
     },
     "tiktok": {
+      "id": "6b3021676a8dfd2bf76033e6",
       "dueAt": "2027-01-05T06:34:00-05:00",
       "title": "Zeratul is finally done ⚔️"
     }
@@ -57,6 +60,16 @@
   "reel": {
     "file": "reel.mp4",
     "music": "Streamable Beats: Color and Shadow (no original sound)",
-    "buffer": {}
+    "buffer": {
+      "instagram": {
+        "id": "6b3021672b0a8710746bf863",
+        "dueAt": "2027-01-08T18:07:00-05:00"
+      },
+      "tiktok": {
+        "id": "6b3021676a8dfd2bf7603412",
+        "dueAt": "2027-01-10T19:02:00-05:00",
+        "title": "When is a mini actually done? ⚔️"
+      }
+    }
   }
 }

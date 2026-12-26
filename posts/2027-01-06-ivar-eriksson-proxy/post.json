@@ -44,12 +44,15 @@
   },
   "buffer": {
     "instagram": {
+      "id": "6b3021682b0a8710746bf866",
       "dueAt": "2027-01-06T06:07:00-05:00"
     },
     "threads": {
+      "id": "6b302168eecc05c0d3a7fd10",
       "dueAt": "2027-01-07T09:32:00-05:00"
     },
     "tiktok": {
+      "id": "6b30216908ffecf39e9dc5a6",
       "dueAt": "2027-01-09T09:32:00-05:00",
       "title": "The Star Player I couldn't afford 🍺"
     }
@@ -57,6 +60,16 @@
   "reel": {
     "file": "reel.mp4",
     "music": "Streamable Beats: Last Call (no original sound)",
-    "buffer": {}
+    "buffer": {
+      "instagram": {
+        "id": "6b3021692b0a8710746bf868",
+        "dueAt": "2027-01-10T18:07:00-05:00"
+      },
+      "tiktok": {
+        "id": "6b3021699150bd720ad7b9df",
+        "dueAt": "2027-01-12T19:02:00-05:00",
+        "title": "My Star Player never played 🍺"
+      }
+    }
   }
 }
