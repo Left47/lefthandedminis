@@ -56,5 +56,22 @@
       "dueAt": "2026-12-29T06:34:00-05:00",
       "title": "Banshee, mid-scream 🗣️"
     }
+  },
+  "reel": {
+    "file": "reel.mp4",
+    "source": "Timelapse/Reels/2026-12-26-banshee/banshee_countdown_reel.mp4",
+    "music": "Streamable Beats: The Yellow One (no original sound)",
+    "track": "The Yellow One.mp3",
+    "buffer": {
+      "instagram": {
+        "id": "6b3021ed2b0a8710746c28b8",
+        "dueAt": "2026-12-29T18:07:00-05:00"
+      },
+      "tiktok": {
+        "id": "6b3021eeb240e18b8719796d",
+        "dueAt": "2027-01-03T19:02:00-05:00",
+        "title": "Banshee, painted at full volume 🗣️"
+      }
+    }
   }
 }
