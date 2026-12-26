@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-30-moon-girl-devil-dinosaur-finished",
+  "date": "2026-12-30",
+  "title": "Moon Girl & Devil Dinosaur",
+  "type": "finished",
+  "game": "Marvel United",
+  "project": "Marvel",
+  "images": [
+    {
+      "file": "01-front.jpg",
+      "alt": "Marvel United Moon Girl riding Devil Dinosaur, a huge red dinosaur with slate blue scales and bared teeth, on a small rubble base with a traffic cone",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-moon-girl-close-up.jpg",
+      "alt": "Close-up of Moon Girl in blue goggles, a yellow helmet and yellow gloves, pointing ahead from Devil Dinosaur's scaly back, his orange eye below her",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-roar.jpg",
+      "alt": "Devil Dinosaur turned to the right with his mouth wide open, tail curling up behind Moon Girl, a small orange and yellow traffic cone under his chin",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "04-side.jpg",
+      "alt": "Full side view of Devil Dinosaur, red with a purple belly and slate blue scales down his back and tail, Moon Girl perched behind his head",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "05-back.jpg",
+      "alt": "Moon Girl and Devil Dinosaur from the far side, showing the purple underside of his long tail and the back of her yellow helmet",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  },
+  "buffer": {
+    "instagram": {
+      "dueAt": "2026-12-30T06:07:00-05:00"
+    },
+    "threads": {
+      "dueAt": "2026-12-30T10:23:00-05:00"
+    },
+    "tiktok": {
+      "dueAt": "2026-12-30T08:40:00-05:00",
+      "title": "Moon Girl & Devil Dinosaur, done 🦖"
+    }
+  },
+  "reel": {
+    "file": "reel.mp4",
+    "music": "Streamable Beats: Rocks and Roads (no original sound)",
+    "buffer": {}
+  }
+}

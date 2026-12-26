@@ -1,0 +1,62 @@
+{
+  "slug": "2027-01-03-zeratul-finished",
+  "date": "2027-01-03",
+  "title": "Zeratul",
+  "type": "finished",
+  "game": "StarCraft",
+  "project": "StarCraft",
+  "images": [
+    {
+      "file": "01-front.jpg",
+      "alt": "StarCraft Zeratul striding forward with teal skin, gold armor and a tattered purple cloak, clear blade out to the side, on a rocky base over a dead Zerg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-close-up.jpg",
+      "alt": "Close-up of Zeratul's teal face half covered by a dark wrap, gold shoulder armor and his clear warp blade in front of the purple cloak",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-blade.jpg",
+      "alt": "Zeratul at an angle with his blade pointing left, torn purple cloak spread behind him, one foot on a brown Zerg carcass",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "04-cloak-left.jpg",
+      "alt": "Zeratul turned to the right, showing the lighter purple highlights and holes in his billowing cloak, free hand reaching low",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "05-cloak-right.jpg",
+      "alt": "Zeratul turned to the left, cloak sweeping back behind him, hand held out, gold greaves and wrapped legs above a slate rock",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  },
+  "buffer": {
+    "instagram": {
+      "dueAt": "2027-01-03T07:27:00-05:00"
+    },
+    "threads": {
+      "dueAt": "2027-01-04T10:17:00-05:00"
+    },
+    "tiktok": {
+      "dueAt": "2027-01-05T06:34:00-05:00",
+      "title": "Zeratul is finally done ⚔️"
+    }
+  },
+  "reel": {
+    "file": "reel.mp4",
+    "music": "Streamable Beats: Color and Shadow (no original sound)",
+    "buffer": {}
+  }
+}

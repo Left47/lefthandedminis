@@ -1,0 +1,62 @@
+{
+  "slug": "2027-01-06-ivar-eriksson-proxy",
+  "date": "2027-01-06",
+  "title": "Ivar Eriksson, Star Player proxy",
+  "type": "finished",
+  "game": "Blood Bowl",
+  "project": "Holy Hand Grenadiers",
+  "images": [
+    {
+      "file": "01-front.jpg",
+      "alt": "Viking miniature used as Blood Bowl's Ivar Eriksson, brown topknot and beard, cream shirt and green trousers, bloody broken bottle in one hand and a foaming mug in the other",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-close-up.jpg",
+      "alt": "Close-up of the viking's scowling face, forked brown beard and blue earring, with the bloody green bottle and overflowing mug in view",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-bottle.jpg",
+      "alt": "The viking from the front, broken bottle held out to his right and mug across his chest, feet planted on stained wooden floorboards",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "04-mug.jpg",
+      "alt": "The viking in left profile, arm stretched out with a wooden mug banded in blue and dripping yellow foam",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "05-back.jpg",
+      "alt": "The viking from behind, showing his hooded cream shirt, belt pouches and rolled green trousers, bottle held low",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  },
+  "buffer": {
+    "instagram": {
+      "dueAt": "2027-01-06T06:07:00-05:00"
+    },
+    "threads": {
+      "dueAt": "2027-01-07T09:32:00-05:00"
+    },
+    "tiktok": {
+      "dueAt": "2027-01-09T09:32:00-05:00",
+      "title": "The Star Player I couldn't afford 🍺"
+    }
+  },
+  "reel": {
+    "file": "reel.mp4",
+    "music": "Streamable Beats: Last Call (no original sound)",
+    "buffer": {}
+  }
+}
