@@ -1,0 +1,34 @@
+{
+  "slug": "2026-12-27-clue-in-a-day",
+  "date": "2026-12-27",
+  "title": "Painting Clue in a day",
+  "type": "finished",
+  "game": "Clue",
+  "project": "Clue",
+  "images": [
+    {
+      "file": "01-lineup.jpg",
+      "alt": "Six painted Clue minis on black velvet, in two rows: Mayor Green, Colonel Mustard and Chef White, then Miss Scarlett, Professor Plum and Solicitor Peacock, each in their signature color",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "02-dining-room.jpg",
+      "alt": "Painted Clue minis in the Dining Room on the game board: Solicitor Peacock in blue, Colonel Mustard in yellow and Miss Scarlett in a red gown, with the gold dagger on the floor",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "03-study-revolver.jpg",
+      "alt": "Painted Professor Plum in a purple sweater and Mayor Green in a green suit on the Clue board beside the gold revolver and a Secret Passage to Kitchen label",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "captions": {
+    "instagram": "instagram.md",
+    "threads": "threads.md",
+    "tiktok": "tiktok.md"
+  },
+  "buffer": {}
+}
